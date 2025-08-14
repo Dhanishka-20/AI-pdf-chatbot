@@ -1,0 +1,20 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.navbar {
+  margin-bottom: 20px;
+}
+
+.table {
+  margin-top: 20px;
+}
+
+.list-group-item a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.list-group-item a:hover {
+  text-decoration: underline;
+}
